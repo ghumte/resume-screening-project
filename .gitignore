@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environment
+.venv/
+
+# Secrets
+.env
+
+# Local vector databases
+chroma_store/
+vector_store/
+
+# Temporary uploaded files
+temp_*
+*.tmp
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
