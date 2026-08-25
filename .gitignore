@@ -26,3 +26,6 @@ temp_*
 # OS files
 .DS_Store
 Thumbs.db
+
+
+# uv run python -m streamlit run app.py
